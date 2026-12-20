@@ -1,0 +1,95 @@
+1
+00:00:00,000 --> 00:00:03,680
+This video may earn a sponsorship fee from battle.training.
+
+2
+00:00:03,680 --> 00:00:05,958
+I built a bot with Codex.
+
+3
+00:00:05,958 --> 00:00:09,508
+In practice, it won 69 of 72 games.
+
+4
+00:00:09,508 --> 00:00:12,958
+How many of its first eight ranked sets did it win?
+
+5
+00:00:12,958 --> 00:00:13,998
+Just three.
+
+6
+00:00:13,998 --> 00:00:17,083
+Before blaming the code, look at who it played.
+
+7
+00:00:17,083 --> 00:00:20,183
+In practice, Swiftrook faced one starter bot.
+
+8
+00:00:20,183 --> 00:00:23,417
+Each of three terrain families had 12 maps.
+
+9
+00:00:23,417 --> 00:00:25,667
+Then I swapped sides on every map.
+
+10
+00:00:25,667 --> 00:00:29,917
+36 maps, 72 games, but only one opponent.
+
+11
+00:00:29,917 --> 00:00:33,197
+It won every city game. Every bridge game, too.
+
+12
+00:00:33,197 --> 00:00:36,167
+All three losses happened on nature maps.
+
+13
+00:00:36,167 --> 00:00:39,557
+On the public ladder, each result covers two games.
+
+14
+00:00:39,557 --> 00:00:42,125
+Swiftrook won its first two sets.
+
+15
+00:00:42,125 --> 00:00:45,135
+Then came two losses, a draw, and another loss.
+
+16
+00:00:45,135 --> 00:00:48,458
+Set seven was a win. Set eight was a loss.
+
+17
+00:00:48,458 --> 00:00:51,408
+That's three wins, four losses and one draw.
+
+18
+00:00:51,408 --> 00:00:53,488
+Count the 16 games separately
+
+19
+00:00:53,488 --> 00:00:56,250
+and you get seven wins and nine losses.
+
+20
+00:00:56,250 --> 00:01:00,140
+A better test would set aside fresh maps and unfamiliar opponents.
+
+21
+00:01:00,140 --> 00:01:04,042
+Play both sides. Report each matchup separately.
+
+22
+00:01:04,042 --> 00:01:06,372
+Check set five on battle.training.
+
+23
+00:01:06,372 --> 00:01:09,112
+One loss, then one win. That's the draw.
+
+24
+00:01:09,112 --> 00:01:11,750
+The replay and code are below.

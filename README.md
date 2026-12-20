@@ -27,6 +27,10 @@ I also ran the SDK's own test harness with its bundled s3.0.0 rules, 20 seeds an
 
 ## The first eight ranked sets
 
+[Watch the 72-second video on Streamable](https://streamable.com/hrxm8a) · [English captions](captions/Swiftrook.en.srt) · [中文字幕](captions/Swiftrook.zh-Hans.srt)
+
+**Video disclosure** · I made this with AI narration for the [battle.training campaign](https://promotedby.ai/opportunities/battle-training-b13h). A fee depends on review. The video is a separate entry from the bot. Streamable's free hosting lasts 90 days from 20 December 2026.
+
 The same controller finished its first eight public sets against eight different opponents with **3 wins, 4 losses and 1 draw** on 19 December 2026 UTC. Each set comprised two games. Counting individual games gives 7 wins and 9 losses. The [fifth set](https://battle.training/watch?match=m_585c2c6d813c) is the useful example. Swiftrook lost the opener and won the second game, so the set was a draw.
 
 Run this from the repository root using Node.js 22 or later.

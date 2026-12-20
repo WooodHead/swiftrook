@@ -1,0 +1,10 @@
+[
+  {"id": "m_52e4868e8af8", "finished": "2026-12-19T17:29:33Z", "slot": 1, "gameWinners": [1, 1], "setWinner": 1},
+  {"id": "m_e4b4c08e4f25", "finished": "2026-12-19T19:31:54Z", "slot": 1, "gameWinners": [1, 1], "setWinner": 1},
+  {"id": "m_c1cbaf4a15e5", "finished": "2026-12-19T20:22:28Z", "slot": 1, "gameWinners": [0, 0], "setWinner": 0},
+  {"id": "m_68da2e91ffe5", "finished": "2026-12-19T20:47:38Z", "slot": 1, "gameWinners": [0, 0], "setWinner": 0},
+  {"id": "m_585c2c6d813c", "finished": "2026-12-19T21:43:06Z", "slot": 0, "gameWinners": [1, 0], "setWinner": null},
+  {"id": "m_9d56982d9f66", "finished": "2026-12-19T22:35:01Z", "slot": 0, "gameWinners": [1, 1], "setWinner": 1},
+  {"id": "m_c0787932bcb6", "finished": "2026-12-19T22:43:28Z", "slot": 0, "gameWinners": [0, 0], "setWinner": 0},
+  {"id": "m_beb9c770784b", "finished": "2026-12-19T23:50:20Z", "slot": 0, "gameWinners": [1, 1], "setWinner": 1}
+]

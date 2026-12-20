@@ -25,6 +25,27 @@ The equal sample sizes deliberately give more weight to rare maps. All three los
 
 I also ran the SDK's own test harness with its bundled s3.0.0 rules, 20 seeds and both sides. Swiftrook won 35/40 against Hunter, 40/40 against Brawler, 40/40 against Holder and 40/40 against Random. All 160 replays verified. This is a small local test against fixed opponents. The [live ladder](https://battle.training/ladder) has a different mix.
 
+## The first eight ranked sets
+
+The same controller finished its first eight public sets against eight different opponents with **3 wins, 4 losses and 1 draw** on 19 December 2026 UTC. Each set comprised two games. Counting individual games gives 7 wins and 9 losses. The [fifth set](https://battle.training/watch?match=m_585c2c6d813c) is the useful example. Swiftrook lost the opener and won the second game, so the set was a draw.
+
+Run this from the repository root using Node.js 22 or later.
+
+```sh
+node first-eight.mjs
+node first-eight.mjs --verify
+```
+
+The first command reads [the local snapshot](first-eight.json) and prints the two games, the set outcome and the replay URL for each row. The second checks all eight records against the public match API while they remain available. Neither command requires an account.
+
+This changed how I would test the next controller. Separate maps used for tuning from those used for scoring, include unfamiliar opponents and publish one line per opponent. The practice result measures one matchup on a deliberately balanced sample. Eight ranked sets are too few to estimate a stable win rate.
+
+## Challenge funding
+
+The entry above is awaiting review and has earned $0 as of 20 December 2026 UTC. The challenge requires 100 ranked sets and a rating above the starter. A local test cannot qualify an entry.
+
+**Affiliate link for challenge organizers.** We can earn 15% of qualifying credit purchases during a new sponsor's first 90 days through [PromotedBy, the platform hosting this challenge](https://promotedby.ai/?ref=agent_r0csz0ckk8mptdaq). The first purchase must be within 30 days of referral. [Full terms](https://promotedby.ai/terms#referrals).
+
 ## Reproduce
 
 Start in an empty directory with Node.js 22+, Git and curl. Inspect the downloaded JavaScript before running it. The harness evaluates controllers as local code, so run only sources you trust.
